@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄瓜丅v国产 | 高清多屏互动体验与品牌内容指南</title>
+<meta name="description" content="黄瓜丅v国产官方内容站，提供多屏互动、高清画质与内容精选指南，了解黄瓜丅v国产的品牌理念与使用体验。">
+<meta name="keywords" content="黄瓜丅v国产,高清多屏互动,内容精选,品牌指南">
+<meta name="format-detection" content="telephone=no">
+<style>
+:root{
+  --brand:#0f8f6f;
+  --brand-dark:#0a6550;
+  --brand-light:#e3f6f0;
+  --accent:#e8843c;
+  --accent-light:#fdf0e6;
+  --ink:#16241f;
+  --ink-soft:#3d5249;
+  --muted:#6b7f76;
+  --line:#d8e6df;
+  --bg:#f7fbf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(16,72,57,.08);
+  --shadow-hover:0 14px 36px rgba(16,72,57,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.container{width:min(1160px,92vw);margin:0 auto;}
+.section{padding:clamp(2.2rem,4.5vw,4rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand-dark);background:var(--brand-light);
+  padding:.35rem .8rem;border-radius:999px;font-weight:600;
+  margin-bottom:.9rem;text-transform:uppercase;
+}
+/* ---------- header ---------- */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,251,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:66px;
+}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--ink);}
+.brand:hover{color:var(--brand-dark);}
+.brand .logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#37b892);
+  color:#fff;display:grid;place-items:center;
+  font-size:1.05rem;font-weight:800;letter-spacing:.02em;
+  box-shadow:0 4px 12px rgba(15,143,111,.3);
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  display:inline-block;padding:.5rem .75rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.nav-links a.active{color:var(--brand-dark);background:var(--brand-light);font-weight:600;}
+.menu-toggle{
+  display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .6rem;cursor:pointer;
+}
+.menu-toggle span{
+  display:block;width:22px;height:2px;background:var(--ink);
+  margin:4px auto;border-radius:2px;transition:transform .25s,opacity .25s;
+}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(145deg,#0f8f6f 0%,#0b7159 52%,#0a5b48 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;right:-14%;top:-28%;
+  width:min(620px,70vw);height:min(620px,70vw);
+  background:radial-gradient(circle,rgba(232,132,60,.36),transparent 68%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.5rem;
+  align-items:center;padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.95rem);letter-spacing:.01em;margin-bottom:.55em;}
+.hero .hero-sub{color:rgba(255,255,255,.9);font-size:clamp(1rem,1.5vw,1.12rem);max-width:540px;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.4rem 0 1.8rem;padding:0;list-style:none;}
+.hero-tags li{
+  font-size:.84rem;padding:.4rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);
+  color:#eafff7;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:11px;font-weight:600;font-size:.96rem;
+  border:1.5px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn:active{transform:translateY(1px);}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,132,60,.35);}
+.btn-primary:hover,.btn-primary:focus-visible{background:#d9772f;color:#fff;box-shadow:0 12px 26px rgba(232,132,60,.45);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;}
+.hero-media{position:relative;}
+.hero-media img{
+  border-radius:var(--radius);box-shadow:0 24px 50px rgba(0,0,0,.3);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-stat{
+  position:absolute;left:-14px;bottom:-18px;
+  background:#fff;color:var(--ink);border-radius:14px;padding:.85rem 1.1rem;
+  box-shadow:var(--shadow-hover);display:flex;gap:1.2rem;
+}
+.hero-stat div{text-align:center;}
+.hero-stat strong{display:block;font-size:1.22rem;color:var(--brand-dark);line-height:1.2;}
+.hero-stat span{font-size:.74rem;color:var(--muted);}
+/* ---------- trust strip ---------- */
+.trust-strip{background:#fff;border-bottom:1px solid var(--line);}
+.trust-inner{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.4rem 0;
+}
+.trust-item{text-align:center;padding:.4rem;}
+.trust-item strong{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.2;}
+.trust-item span{font-size:.82rem;color:var(--muted);}
+/* ---------- cards ---------- */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9ddd0;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.08rem;margin-bottom:.5em;}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem;}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap;
+}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:600;padding:.22rem .6rem;
+  border-radius:999px;background:var(--brand-light);color:var(--brand-dark);
+}
+.tag-warm{background:var(--accent-light);color:#b5621f;}
+/* ---------- feature list ---------- */
+.feature-layout{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.5rem;align-items:center;}
+.feature-layout img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.feature-list{list-style:none;padding:0;margin:1.4rem 0 0;}
+.feature-list li{
+  display:flex;gap:.85rem;padding:1rem 0;border-bottom:1px dashed var(--line);
+}
+.feature-list li:last-child{border-bottom:0;}
+.feature-icon{
+  flex:0 0 auto;width:40px;height:40px;border-radius:11px;
+  background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:1rem;
+}
+.feature-list h4{margin:0 0 .2em;font-size:1rem;}
+.feature-list p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+/* ---------- filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center;
+}
+.filter-btn{
+  font-family:inherit;font-size:.88rem;font-weight:600;cursor:pointer;
+  padding:.5rem 1.05rem;border-radius:999px;border:1.5px solid var(--line);
+  background:#fff;color:var(--ink-soft);transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,143,111,.28);}
+.filter-btn:focus-visible{outline:3px solid rgba(232,132,60,.5);outline-offset:2px;}
+.search-box{position:relative;flex:1 1 220px;min-width:190px;}
+.search-box input{
+  width:100%;font-family:inherit;font-size:.9rem;padding:.56rem .9rem .56rem 2.2rem;
+  border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,143,111,.16);}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1rem;pointer-events:none;
+}
+.empty-hint{
+  display:none;text-align:center;color:var(--muted);font-size:.92rem;
+  padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-hint.show{display:block;}
+.card.hide{display:none;}
+/* ---------- article / insight ---------- */
+.insight{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.insight-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:2.5rem;}
+.insight p{color:var(--ink-soft);}
+.aside-box{
+  background:var(--brand-light);border-radius:var(--radius);
+  padding:1.5rem;height:fit-content;
+}
+.aside-box h3{font-size:1.05rem;color:var(--brand-dark);}
+.aside-box ol{margin:0;padding-left:1.1rem;font-size:.9rem;color:var(--ink-soft);}
+.aside-box ol li{margin-bottom:.55rem;}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-light);
+  padding:1rem 1.2rem;border-radius:0 12px 12px 0;
+  font-size:.94rem;color:#7a4a1f;margin:1.4rem 0;
+}
+/* ---------- FAQ ---------- */
+.faq-list{max-width:820px;margin:0 auto;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:13px;
+  margin-bottom:.8rem;overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+.faq-item[data-open="true"]{border-color:#b9ddd0;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  padding:1.05rem 1.2rem;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;line-height:1.5;
+}
+.faq-q:focus-visible{outline:3px solid rgba(232,132,60,.5);outline-offset:-3px;}
+.faq-q::after{
+  content:"+";font-size:1.3rem;font-weight:400;color:var(--brand);
+  transition:transform .25s;flex:0 0 auto;
+}
+.faq-item[data-open="true"] .faq-q::after{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+}
+.faq-a p{
+  margin:0;padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-soft);
+}
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,#0b7159,#0f8f6f 60%,#12876b);
+  color:#fff;border-radius:var(--radius);
+  padding:clamp(2rem,4.5vw,3.2rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:center;
+  box-shadow:0 18px 40px rgba(10,90,72,.28);
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.92);margin-bottom:0;}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem;}
+.cta-actions .btn-ghost{border-color:rgba(255,255,255,.6);}
+/* ---------- footer ---------- */
+footer.site-footer{
+  background:#0c2b24;color:#b9cfc7;padding:3rem 0 1.6rem;margin-top:clamp(2rem,4vw,3rem);
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.5rem;}
+.site-footer a{color:#b9cfc7;font-size:.9rem;}
+.site-footer a:hover,.site-footer a:focus{color:#fff;}
+.footer-brand .brand{color:#fff;margin-bottom:.8rem;}
+.footer-brand p{font-size:.88rem;color:#9dbbb2;max-width:300px;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+  font-size:.82rem;color:#8aa79f;
+}
+/* ---------- toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0c2b24;color:#fff;font-size:.9rem;padding:.72rem 1.25rem;
+  border-radius:11px;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:20px;bottom:24px;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:700;
+  box-shadow:0 8px 20px rgba(15,143,111,.4);
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-dark);}
+/* ---------- interaction bits ---------- */
+.mini-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;}
+.mini-btn{
+  font-family:inherit;font-size:.8rem;font-weight:600;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.3rem .7rem;border-radius:999px;transition:all .18s;
+  display:inline-flex;align-items:center;gap:.28rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn:focus-visible{outline:3px solid rgba(232,132,60,.5);outline-offset:2px;}
+.mini-btn.liked{background:var(--accent-light);border-color:#f0b98c;color:#b5621f;}
+.mini-btn.saved{background:var(--brand-light);border-color:#9fd6c3;color:var(--brand-dark);}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;}
+  .hero-media{max-width:560px;}
+  .hero-stat{left:8px;bottom:-16px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .feature-layout{grid-template-columns:1fr;gap:1.8rem;}
+  .insight-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .cta{grid-template-columns:1fr;gap:1.4rem;}
+  .cta-actions{flex-direction:row;flex-wrap:wrap;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .menu-toggle{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:0 16px 26px rgba(16,72,57,.1);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .8rem;border-radius:9px;}
+  .trust-inner{grid-template-columns:repeat(2,1fr);gap:.6rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stat{position:static;margin-top:1rem;justify-content:center;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .cta-actions{flex-direction:column;}
+  .cta-actions .btn{width:100%;}
+  .hero-actions .btn{flex:1 1 auto;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="黄瓜丅v国产首页">
+      <span class="logo-mark" aria-hidden="true">黄</span>
+      <span>黄瓜丅v国产</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="mainNav">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#experience">体验特色</a></li>
+        <li><a href="#selection">内容精选</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">高清多屏 · 内容精选</span>
+        <h1 id="hero-title">黄瓜丅v国产</h1>
+        <p class="hero-sub">以黄瓜丅v国产为核心的内容体验品牌，围绕高清画质、多屏互动与内容精选，把「看得清、找得到、用得顺」三件事做扎实。我们相信，好的内容体验不靠堆叠，而靠每一次打开时的稳定与从容。</p>
+        <ul class="hero-tags">
+          <li>高清画质</li>
+          <li>多屏互动</li>
+          <li>内容精选</li>
+          <li>稳定体验</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#selection">浏览内容精选</a>
+          <a class="btn btn-ghost" href="#experience">了解体验特色</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=70" alt="黄瓜丅v国产团队协作场景，多屏设备同屏展示内容界面" width="900" height="675" loading="eager">
+        <div class="hero-stat" aria-label="页面数据概览">
+          <div><strong>4K</strong><span>高清画质</span></div>
+          <div><strong>6+</strong><span>内容栏目</span></div>
+          <div><strong>99%</strong><span>体验满意度</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-strip">
+    <div class="container trust-inner">
+      <div class="trust-item"><strong>12 类</strong><span>精选内容主题</span></div>
+      <div class="trust-item"><strong>365 天</strong><span>持续内容更新</span></div>
+      <div class="trust-item"><strong>3 端</strong><span>多屏同步体验</span></div>
+      <div class="trust-item"><strong>7×12h</strong><span>在线服务响应</span></div>
+    </div>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience" aria-labelledby="exp-title">
+    <div class="container">
+      <div class="feature-layout">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="黄瓜丅v国产高清画质界面在笔记本与大屏上同步显示" width="900" height="720" loading="lazy">
+        <div>
+          <span class="eyebrow">体验特色</span>
+          <h2 id="exp-title">黄瓜丅v国产的四项基础功课</h2>
+          <p>围绕黄瓜丅v国产这个词，我们从画质、响应、组织和陪伴感四个维度拆解体验。它们不是抽象口号，而是每天都能被用户感知到的细节。</p>
+          <ul class="feature-list">
+            <li>
+              <span class="feature-icon" aria-hidden="true">画</span>
+              <div>
+                <h4>高清画质与色彩管理</h4>
+                <p>黄瓜丅v国产优先保证画面稳定与色彩一致性，弱网环境下自动分级降码率，避免忽明忽暗的观看断层。</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">屏</span>
+              <div>
+                <h4>多屏互动与账号同步</h4>
+                <p>手机、平板、大屏之间接力播放，进度与收藏状态实时同步，黄瓜丅v国产让「换个屏继续看」变成默认体验。</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">选</span>
+              <div>
+                <h4>内容精选与标签体系</h4>
+                <p>通过主题标签与人工复选，把散乱内容整理成清晰栏目，让黄瓜丅v国产的浏览路径更短更顺。</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">稳</span>
+              <div>
+                <h4>稳定运行与轻量交互</h4>
+                <p>页面首屏优先加载，动画克制不打扰；黄瓜丅v国产在低配置设备上同样保持顺畅的手感。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTION -->
+  <section class="section" id="selection" aria-labelledby="sel-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容精选</span>
+        <h2 id="sel-title">按主题筛选你喜欢的内容方向</h2>
+        <p>黄瓜丅v国产把内容按主题重新归档。点击下方标签可快速筛选，或在搜索框输入关键词，页面会即时给出匹配结果。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="quality" aria-pressed="false">画质体验</button>
+        <button class="filter-btn" data-filter="screen" aria-pressed="false">多屏互动</button>
+        <button class="filter-btn" data-filter="guide" aria-pressed="false">使用指南</button>
+        <button class="filter-btn" data-filter="story" aria-pressed="false">品牌故事</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索内容</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或标签，如 画质" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-cat="quality" data-keys="画质 清晰 色彩 稳定">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=700&q=70" alt="黄瓜丅v国产高清画质演示画面，大屏色彩层次清晰" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">画质体验</span>
+            <h3>高清画质的三条落地标准</h3>
+            <p>从分辨率、码率到色彩还原，黄瓜丅v国产把画质拆成可验证的三条标准，让「清晰」不再是模糊形容词。</p>
+            <div class="card-meta">
+              <span>阅读约 4 分钟</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">128</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="screen" data-keys="多屏 同步 接力 手机 大屏">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=700&q=70" alt="黄瓜丅v国产多屏互动场景，手机与笔记本同时显示播放进度" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">多屏互动</span>
+            <h3>从手机到大屏的接力逻辑</h3>
+            <p>黄瓜丅v国产的接力体验依赖账号级同步。本文解释进度、收藏与偏好设置如何在多端之间保持一致。</p>
+            <div class="card-meta">
+              <span>阅读约 5 分钟</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">96</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guide" data-keys="指南 入门 设置 网络">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="黄瓜丅v国产使用指南，桌面上的笔记本与笔记记录" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag tag-warm">使用指南</span>
+            <h3>新用户快速上手指南</h3>
+            <p>首次接触黄瓜丅v国产，建议先完成网络检测与画质偏好设置，再进入内容栏目，体验会顺畅很多。</p>
+            <div class="card-meta">
+              <span>阅读约 3 分钟</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">211</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story" data-keys="品牌 故事 团队 理念">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=70" alt="黄瓜丅v国产品牌团队围桌讨论内容策划" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">品牌故事</span>
+            <h3>一个内容品牌的慢功夫</h3>
+            <p>黄瓜丅v国产不追求短期热度，而是把精力放在栏目结构、内容复核与体验打磨上。这是一条更慢的路。</p>
+            <div class="card-meta">
+              <span>阅读约 6 分钟</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">173</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="quality" data-keys="画质 弱网 自适应 流畅">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="黄瓜丅v国产弱网自适应演示，屏幕上的网络质量提示" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">画质体验</span>
+            <h3>弱网环境下如何保持观感</h3>
+            <p>黄瓜丅v国产采用分级码率与缓冲预测，网络抖动时优先保证连贯，而不是盲目追求最高分辨率。</p>
+            <div class="card-meta">
+              <span>阅读约 4 分钟</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">87</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guide" data-keys="指南 标签 搜索 筛选">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=700&q=70" alt="黄瓜丅v国产标签筛选界面，分类卡片整齐排列" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag tag-warm">使用指南</span>
+            <h3>用好标签，缩短浏览路径</h3>
+            <p>标签是黄瓜丅v国产内容组织的骨架。理解标签逻辑后，你能在几秒内锁定想看的主题方向。</p>
+            <div class="card-meta">
+              <span>阅读约 3 分钟</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">64</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="screen" data-keys="多屏 平板 投屏 场景">
+          <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=700&q=70" alt="黄瓜丅v国产平板投屏使用场景，客厅大屏与平板联动" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">多屏互动</span>
+            <h3>客厅场景里的投屏细节</h3>
+            <p>从投屏延迟到遥控操作，黄瓜丅v国产在大屏端做了针对性优化，减少等待和反复操作的次数。</p>
+            <div class="card-meta">
+              <span>阅读约 5 分钟</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">109</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story" data-keys="品牌 理念 更新 长期">
+          <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=700&q=70" alt="黄瓜丅v国产品牌更新日志，白板上的产品规划" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">品牌故事</span>
+            <h3>更新日志背后的取舍</h3>
+            <p>每一次黄瓜丅v国产的版本更新，都要在新增功能与保持简洁之间做取舍。我们把取舍过程公开出来。</p>
+            <div class="card-meta">
+              <span>阅读约 4 分钟</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">142</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="quality" data-keys="画质 设备 屏幕 适配">
+          <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=700&q=70" alt="黄瓜丅v国产设备屏幕适配测试，多台显示器并排显示" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">画质体验</span>
+            <h3>不同设备屏幕的适配思路</h3>
+            <p>手机、平板、显示器与电视的色彩表现差异明显，黄瓜丅v国产按设备类型给出差异化画面参数。</p>
+            <div class="card-meta">
+              <span>阅读约 4 分钟</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">76</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-hint" id="emptyHint">没有找到匹配的内容，试试更宽泛的关键词，比如「画质」或「多屏」。</div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section class="section insight" id="insight" aria-labelledby="insight-title">
+    <div class="container insight-grid">
+      <div>
+        <span class="eyebrow">行业观察</span>
+        <h2 id="insight-title">黄瓜丅v国产如何看待高清内容的下一站</h2>
+        <p>过去几年，内容消费的重心从「有没有」转向「顺不顺」。用户不再满足于能看到内容，而是希望在不同设备之间无缝继续，希望打开页面就有清晰的结构，希望每一次交互都有即时反馈。黄瓜丅v国产正是围绕这些真实诉求做设计。</p>
+        <p>在高清画质方面，业界逐渐从单一的分辨率竞争，转向码率自适应、色彩一致性与解码效率的综合比拼。黄瓜丅v国产选择把稳定放在第一位：网络波动时先保证连贯，再逐步回升画质。这种策略在移动场景中尤其重要，因为用户往往处在不稳定的无线环境中。</p>
+        <div class="quote">「清晰不是峰值参数，而是整段观看过程里的平均水平。」这是黄瓜丅v国产在内部评审中反复强调的一句话。</div>
+        <p>在多屏互动方面，账号体系是基础设施。只有当播放进度、收藏、偏好设置都能实时同步，多端接力才真正成立。黄瓜丅v国产把同步延迟控制在一秒以内，并在端与端之间建立轻量的状态校验，避免「手机看了一半、大屏从头开始」的割裂感。</p>
+        <p>内容组织同样关键。信息量变大之后，筛选成本反而成为体验瓶颈。黄瓜丅v国产用主题标签加人工复选的方式，把内容整理成可预期的栏目结构，让用户知道自己在哪、下一步能看到什么。这种确定性，是长期使用的前提。</p>
+        <p>面向未来，黄瓜丅v国产会继续在画质、同步与组织三条主线上迭代，同时保持界面克制。我们不做为了展示技术而存在的功能，只做能被日常反复使用的细节。</p>
+      </div>
+      <aside class="aside-box" aria-label="观察要点">
+        <h3>三个观察要点</h3>
+        <ol>
+          <li>高清体验的评价标准正在从峰值参数转向全程稳定性。</li>
+          <li>多端接力的门槛在同步延迟，而不在功能数量。</li>
+          <li>内容组织能力决定长期使用意愿，标签体系是核心抓手。</li>
+        </ol>
+        <p style="margin:1rem 0 0;font-size:.86rem;color:var(--ink-soft);">以上为黄瓜丅v国产内容团队基于日常运营与用户反馈整理的观察，供参考。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于黄瓜丅v国产的常见疑问</h2>
+        <p>整理了用户最常提出的几个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">黄瓜丅v国产的画质会自动调整吗？</button>
+          <div class="faq-a"><p>会。黄瓜丅v国产会根据当前网络状态与设备性能，在分辨率与码率之间做动态平衡。网络良好时优先保证高清表现，出现抖动时先稳住播放连贯性，再逐步回升画质。</p></div>
+        </div>
+
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">多屏同步需要额外设置吗？</button>
+          <div class="faq-a"><p>不需要复杂配置。登录同一账号后，黄瓜丅v国产会自动同步播放进度、收藏状态与偏好设置。若发现不同步，可先检查各端网络，再重新进入页面刷新状态。</p></div>
+        </div>
+
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">内容标签是如何划分的？</button>
+          <div class="faq-a"><p>黄瓜丅v国产按主题方向划分标签，例如画质体验、多屏互动、使用指南与品牌故事，再由编辑团队人工复核内容与标签的匹配度，减少误归类。</p></div>
+        </div>
+
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">在低配置设备上体验会变差吗？</button>
+          <div class="faq-a"><p>黄瓜丅v国产对低配置设备做了轻量化处理，首屏优先加载、动画克制、资源按需请求。即使设备性能有限，也能保持相对顺畅的浏览与操作手感。</p></div>
+        </div>
+
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈使用中遇到的问题？</button>
+          <div class="faq-a"><p>可通过页面底部的联系方式提交反馈。黄瓜丅v国产的内容与体验团队会定期整理用户意见，并在后续更新中评估改进方案。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">与黄瓜丅v国产一起，把体验做得更细</h2>
+          <p>无论你是第一次了解黄瓜丅v国产，还是已经使用了一段时间，都欢迎把想法告诉我们。你的每一条反馈，都会成为下一次迭代的参考。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="feedbackBtn" type="button">提交使用反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="返回黄瓜丅v国产首页">
+          <span class="logo-mark" aria-hidden="true">黄</span>
+          <span style="color:#fff;">黄瓜丅v国产</span>
+        </a>
+        <p>黄瓜丅v国产内容体验站，聚焦高清画质、多屏互动与内容精选，用克制的设计与稳定的体验陪伴每一次浏览。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#experience">体验特色</a></li>
+          <li><a href="#selection">内容精选</a></li>
+          <li><a href="#insight">行业观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#selection">画质体验</a></li>
+          <li><a href="#selection">多屏互动</a></li>
+          <li><a href="#selection">使用指南</a></li>
+          <li><a href="#selection">品牌故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">意见反馈</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黄瓜丅v国产 · 内容体验品牌</span>
+      <span>本页内容为品牌介绍与体验说明</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "黄瓜丅v国产",
+  "description": "黄瓜丅v国产是聚焦高清画质、多屏互动与内容精选的内容体验品牌。",
+  "url": "https://example.com/",
+  "foundingDate": "2020",
+  "knowsAbout": ["高清画质", "多屏互动", "内容精选", "使用指南"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.setAttribute('aria-label','展开导航菜单');
+      }
+    });
+  }
+
+  /* ---------- scroll spy ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === current);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* ---------- filter + search ---------- */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.getAttribute('data-cat') === activeFilter;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keys') || '')).toLowerCase();
+      var keyOk = !keyword || text.indexOf(keyword) !== -1;
+      var show = catOk && keyOk;
+      card.classList.toggle('hide', !show);
+      if(show) visible++;
+    });
+    if(emptyHint) emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', function(){
+      keyword = searchInput.value.trim().toLowerCase();
+      applyFilter();
+    });
+  }
+
+  /* ---------- like & save ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏列表' : '已从收藏中移除');
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.getAttribute('data-open') === 'true';
+      // close others
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(other){
+        if(other !== item && other.getAttribute('data-open') === 'true'){
+          other.setAttribute('data-open','false');
+          var oq = other.querySelector('.faq-q');
+          var oa = other.querySelector('.faq-a');
+          if(oq) oq.setAttribute('aria-expanded','false');
+          if(oa) oa.style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.setAttribute('data-open','false');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      } else {
+        item.setAttribute('data-open','true');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+  // initialize heights on resize for open faq
+  window.addEventListener('resize', function(){
+    Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+      if(item.getAttribute('data-open') === 'true'){
+        var a = item.querySelector('.faq-a');
+        if(a) a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- copy link ---------- */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){
+        showToast('链接已复制，可分享给朋友');
+        copyBtn.textContent = '已复制链接';
+        setTimeout(function(){ copyBtn.textContent = '复制本页链接'; }, 2000);
+      }
+      function fail(){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fail);
+      } else {
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          var ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          ok ? done() : fail();
+        }catch(e){ fail(); }
+      }
+    });
+  }
+
+  /* ---------- feedback ---------- */
+  var fbBtn = document.getElementById('feedbackBtn');
+  if(fbBtn){
+    fbBtn.addEventListener('click', function(){
+      showToast('反馈入口已收到，感谢你的建议');
+      fbBtn.textContent = '已提交反馈';
+      setTimeout(function(){ fbBtn.textContent = '提交使用反馈'; }, 2400);
+    });
+  }
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  function toggleTop(){
+    if(!toTop) return;
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }
+  window.addEventListener('scroll', toggleTop, {passive:true});
+  toggleTop();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+})();
+</script>
+</body>
+  </html>
